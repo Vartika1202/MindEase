@@ -1,0 +1,45 @@
+.footer-section {
+  background-color: #2d2b31;
+  position: relative;
+}
+
+.therapy-card {
+  background-color: #a1946b;
+  color: white;
+  border-radius: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  top: -80px;
+}
+
+.therapy-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.therapy-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.therapy-text {
+  font-size: 1rem;
+  color: #e0f7fa;
+}
+
+.footer-links {
+  background-color: #2d2b31;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-text span {
+  color: #bbb;
+  cursor: pointer;
+}
+
+.footer-text span:hover {
+  color: #fff;
+  text-decoration: underline;
+}

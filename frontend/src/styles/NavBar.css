@@ -1,0 +1,34 @@
+.custom-navbar {
+  height: 60px;
+  z-index: 1050;
+  padding: 0 2rem;
+  background-color: #191315;
+}
+
+.logo-wrap {
+  margin-left: 1rem;
+}
+
+.navbar-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 45px;
+}
+
+/* Nav link styles */
+.nav-link {
+  font-weight: 500;
+  color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin: 0 0.5rem;
+}
+
+/* Hover effect: background + color + slight pop */
+.custom-link:hover {
+  background-color: #f0f0f0;
+  color: #15263A;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

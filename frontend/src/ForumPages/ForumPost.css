@@ -1,0 +1,30 @@
+/* src/styles/ForumPost.css */
+
+.forum-post {
+  background-color: #ffffff;
+}
+
+.post-title {
+  font-weight: 700;
+}
+
+.avatar-sm {
+  width: 32px;
+  height: 32px;
+}
+
+.user-info .user-name-small {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.comment {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.comment .fw-semibold {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}

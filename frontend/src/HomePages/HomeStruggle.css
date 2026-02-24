@@ -1,0 +1,24 @@
+.struggle-section {
+  background-color: #f7f0b1;
+}
+
+.section-heading {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.section-description {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.struggle-card {
+  height: 100%;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.struggle-icon {
+  width: 48px;
+  height: 48px;
+}

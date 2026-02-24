@@ -1,0 +1,39 @@
+.forum-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  background-image: url("https://i.pinimg.com/736x/b0/d4/57/b0d457e08299ecfaad887de9199cd082.jpg");
+  margin-top: 50px;
+  margin-bottom: 40px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.forum-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.forum-description {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.forum-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forum-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.custom-outline-btn{
+  border-color: #BCCDE9;
+}
+
+.custom-outline-btn:hover {
+  background-color:#BCCDE9 ;
+}

@@ -1,0 +1,37 @@
+# GENERAL
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# ENV FILES (SECRETS)
+.env
+*.env
+
+# PYTHON BACKEND
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+venv/
+
+# NODE / FRONTEND
+node_modules/
+dist/
+.cache/
+.vite/
+
+# IDE / EDITOR
+.vscode/
+.idea/
+
+# OLLAMA / AI MODELS
+*.bin
+*.gguf

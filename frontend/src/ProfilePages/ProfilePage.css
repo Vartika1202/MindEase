@@ -1,0 +1,34 @@
+.profile-page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ddd;
+}
+
+.icon-edit {
+  position: absolute;
+  top: 38px;
+  right: 15px;
+  color: #888;
+  cursor: pointer;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 135px;
+  top: 10px;
+  color: #555;
+  cursor: pointer;
+}
+
+button:focus,
+input:focus,
+select:focus {
+  box-shadow: none;
+}
